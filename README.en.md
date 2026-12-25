@@ -43,7 +43,8 @@ examples/                synthetic assets + one command to run the whole chain
 
 ```bash
 git clone https://github.com/xzh767/video-editor-skills && cd video-editor-skills
-bash examples/smoke_test.sh
+bash install.sh                 # copies the 4 skills into ~/.claude/skills and ~/.codex/skills (or --dir)
+bash examples/smoke_test.sh     # synthetic end-to-end run, no network, no keys
 ```
 
 It runs: environment doctor → synthetic assets → `probe` → labelled contact sheet → `beatgrid` on a 120 BPM click track (asserts tempo and beat grid) → LRC tools + karaoke ASS → `build.py` (4 scenes, 22.5 s, burned-in karaoke) → deliverable contract check.

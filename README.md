@@ -56,7 +56,8 @@ examples/                合成素材 + 一条命令跑通全链路
 
 ```bash
 git clone https://github.com/xzh767/video-editor-skills && cd video-editor-skills
-bash examples/smoke_test.sh
+bash install.sh                 # 把 4 个 skill 装进 ~/.claude/skills / ~/.codex/skills（或 --dir 指定）
+bash examples/smoke_test.sh     # 合成素材跑通全链路，不需要网络和密钥
 ```
 
 它会依次跑：环境自检 → 合成素材 → `probe` → 联系表 → `beatgrid`（断言拍点）→ LRC 工具 + 卡拉OK ASS → `build.py`（4 镜 22.5s，烧字幕）→ 交付校验。
