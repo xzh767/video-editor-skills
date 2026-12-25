@@ -1,0 +1,7 @@
+examples/demo/
+__pycache__/
+*.pyc
+out/
+*.mp4
+*.jpg
+.DS_Store

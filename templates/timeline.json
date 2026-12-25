@@ -1,0 +1,17 @@
+{
+  "_comment": "Copy this project/ folder next to build.py. Every scene: asset + start/end (seconds, cut at lyric/phrase boundaries). See skills/video-editing/references/ffmpeg-build.md.",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "crossfade_s": 0,
+  "audio": "assets/audio/ref.mp3",
+  "audio_gain_db": 0,
+  "subs_ass": "",
+  "out_name": "final.mp4",
+  "scenes": [
+    {"id": "01", "asset": "photo:01_bridge_morning", "start": 0.0, "end": 6.4, "kb": "in"},
+    {"id": "02", "asset": "video:02_clouds_loop", "start": 6.4, "end": 12.2},
+    {"id": "03", "asset": "gen:03_red_flag", "start": 12.2, "end": 16.0, "text": "1921", "style": {"rule": "top"}},
+    {"id": "04", "asset": "photo:04_ocean_wide", "start": 16.0, "end": 22.5, "kb": "panr"}
+  ]
+}
